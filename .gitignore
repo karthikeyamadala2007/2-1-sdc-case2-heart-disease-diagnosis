@@ -1,0 +1,23 @@
+#Python cache
+__pycache__/
+*.py[cod]
+# Virtual environment
+.venv/
+venv/
+env/
+# Environment/secrets
+.env
+.env.*
+# VS Code
+.vscode/
+# Pytest/coverage
+.pytest_cache/
+.coverage
+htmlcov/
+# Logs
+*.log
+# OS files
+.DS_Store
+Thumbs.db
+# Jupyter 
+.ipynb_checkpoints/
